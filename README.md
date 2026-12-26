@@ -6,7 +6,7 @@
 ![Stars](https://img.shields.io/badge/stars-1.4k-yellow?style=for-the-badge&logo=github)
 ![Downloads](https://img.shields.io/badge/downloads-354.3K-blue?style=for-the-badge&logo=github)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)
-![Version](https://img.shields.io/badge/version-1.3.65-brightgreen?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.4.0-brightgreen?style=for-the-badge)
 
   <p>
     <a href="../../releases">
